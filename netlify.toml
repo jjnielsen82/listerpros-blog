@@ -2,6 +2,295 @@
   publish = "blog-dist"
   command = "pip install -r requirements.txt && npm run build"
 
+# Retired 2026-12-05: posts that quoted out-of-date media prices. 301 to the live pricing page.
+[[redirects]]
+  from = "/2026-real-estate-photography-pricing-trends-in-arizona"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/2026-real-estate-photography-pricing-trends-in-arizona.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/2026-real-estate-photography-pricing-trends-in-arizona"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/2026-real-estate-photography-pricing-trends-in-arizona.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/arizona-real-estate-photography-pricing-trends-in-2026"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/arizona-real-estate-photography-pricing-trends-in-2026.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/arizona-real-estate-photography-pricing-trends-in-2026"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/arizona-real-estate-photography-pricing-trends-in-2026.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/arizona-real-estate-photography-pricing-what-agents-should-k"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/arizona-real-estate-photography-pricing-what-agents-should-k.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/arizona-real-estate-photography-pricing-what-agents-should-k"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/arizona-real-estate-photography-pricing-what-agents-should-k.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/arizona-real-estate-photography-pricing-what-agents-need-to-"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/arizona-real-estate-photography-pricing-what-agents-need-to-.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/arizona-real-estate-photography-pricing-what-agents-need-to-"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/arizona-real-estate-photography-pricing-what-agents-need-to-.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/real-estate-photography-pricing-trends-in-arizona-markets"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/real-estate-photography-pricing-trends-in-arizona-markets.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/real-estate-photography-pricing-trends-in-arizona-markets"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/real-estate-photography-pricing-trends-in-arizona-markets.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/how-real-estate-photography-pricing-affects-arizona-home-sal"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/how-real-estate-photography-pricing-affects-arizona-home-sal.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/how-real-estate-photography-pricing-affects-arizona-home-sal"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/how-real-estate-photography-pricing-affects-arizona-home-sal.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/how-to-choose-a-real-estate-photographer-in-arizona-7-tips"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/how-to-choose-a-real-estate-photographer-in-arizona-7-tips.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/how-to-choose-a-real-estate-photographer-in-arizona-7-tips"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/how-to-choose-a-real-estate-photographer-in-arizona-7-tips.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/maximizing-roi-with-real-estate-photography-in-arizona"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/maximizing-roi-with-real-estate-photography-in-arizona.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/maximizing-roi-with-real-estate-photography-in-arizona"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/maximizing-roi-with-real-estate-photography-in-arizona.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/how-professional-real-estate-photography-sells-arizona-homes"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/how-professional-real-estate-photography-sells-arizona-homes.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/how-professional-real-estate-photography-sells-arizona-homes"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/how-professional-real-estate-photography-sells-arizona-homes.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/why-arizona-agents-embrace-zillow-3d-home-tours-in-2026"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/why-arizona-agents-embrace-zillow-3d-home-tours-in-2026.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/why-arizona-agents-embrace-zillow-3d-home-tours-in-2026"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/why-arizona-agents-embrace-zillow-3d-home-tours-in-2026.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ai-virtual-staging-tips-for-arizona-real-estate-agents"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ai-virtual-staging-tips-for-arizona-real-estate-agents.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/ai-virtual-staging-tips-for-arizona-real-estate-agents"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/ai-virtual-staging-tips-for-arizona-real-estate-agents.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/how-ai-virtual-staging-boosts-arizona-home-sales"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/how-ai-virtual-staging-boosts-arizona-home-sales.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/how-ai-virtual-staging-boosts-arizona-home-sales"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/how-ai-virtual-staging-boosts-arizona-home-sales.html"
+  to = "https://listerpros.com/pricing"
+  status = 301
+  force = true
+
 [[redirects]]
 from = "/tag/:tag"
 to = "/tag/:tag/index.html"

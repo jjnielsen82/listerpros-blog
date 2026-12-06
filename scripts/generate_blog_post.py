@@ -212,7 +212,6 @@ TOPIC_CATEGORIES = {
         "Matterport real estate trends",
         "drone regulations for real estate",
         "smartphone vs professional real estate photos",
-        "real estate photography pricing trends",
         "video marketing statistics real estate",
         "virtual staging technology advances",
         "real estate CRM integration with media",
@@ -457,6 +456,9 @@ CONTENT GUIDELINES:
 - Break up text with subheadings every 200-300 words
 - Use bullet points and numbered lists for scanability
 - Include relevant internal context about professional photography benefits
+- NEVER state prices, price ranges, fees, discounts, promo codes or "starting at" amounts for real estate photography,
+  video, drone, 3D tours, floor plans, virtual staging or any other listing-media service (ours or anyone's).
+  Prices change and old posts stay in Google. To talk about cost, say "see current pricing at listerpros.com/pricing".
 
 SEO REQUIREMENTS:
 - Include primary keyword in first 100 words naturally
