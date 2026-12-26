@@ -4,6 +4,7 @@ import shutil,os
 os.environ['LP_BLOG_SOURCE']=str(Path(__file__).resolve().parent.parent)
 from build import theme,VERSION,R
 from blog_archives import build as archives
+from late_counters import late_counters
 ROOT=R.parent;OUT=ROOT/'blog-dist'
 OUT.mkdir(exist_ok=True)
 for p in ROOT.glob('*.html'):(OUT/p.name).write_text(theme(p.read_text(),p.name,True))
@@ -15,4 +16,5 @@ for name in ['robots.txt','sitemap.xml']:
  if (ROOT/name).exists():shutil.copy2(ROOT/name,OUT/name)
 shutil.copy2(R/'templates/blog-netlify.toml',OUT/'netlify.toml')
 (OUT/'_headers').unlink(missing_ok=True)
+for p in OUT.rglob('*.html'):p.write_text(late_counters(p.read_text()))
 print('Built',len(list(OUT.rglob('*.html'))),'styled blog pages')
