@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 ROOT=Path(__file__).resolve().parent.parent;OUT=ROOT/'images/w'
-SETS=[('images/blog','*.jpg',(400,))]
+SETS=[('images/blog','*.jpg',(680,))]
 REPACK=['images/blog/*.jpg']
 def ssim(a,b):
     f=blur;ma,mb=f(a),f(b);va,vb,c=f(a*a)-ma*ma,f(b*b)-mb*mb,f(a*b)-ma*mb

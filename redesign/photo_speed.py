@@ -16,9 +16,9 @@ def quicken_blog(s,root):
         if not src.startswith(CDN):continue
         name=src[len(CDN):];file=root/'images'/name;dim=size(file) if file.exists() and name.lower().endswith('.jpg') else None
         if not dim:continue
-        img['src']='/blog/images/'+name;small=root/'images/w'/(file.stem.lower()+'-400.webp')
+        img['src']='/blog/images/'+name;small=root/'images/w'/(file.stem.lower()+'-680.webp')
         if img.get('height')=='440':  # a card in the list: 366 px wide on a computer, the full width of a phone
-            if small.exists():img['srcset']=f"/blog/images/w/{small.name} 400w, {img['src']} {dim[0]}w";img['sizes']='(max-width:1100px) 100vw, 400px'
+            if small.exists():img['srcset']=f"/blog/images/w/{small.name} 680w, {img['src']} {dim[0]}w";img['sizes']='(max-width:1100px) 100vw, 400px'
         else:img['width'],img['height']=map(str,dim)
         if first:
             first=False;img.attrs.pop('loading',None);img['fetchpriority']='high'
