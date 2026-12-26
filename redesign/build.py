@@ -7,6 +7,7 @@ try:
 except ImportError:
  import tomli
 from patch_offer import patch as patch_offer
+from photo_speed import quicken_blog
 from blog_archives import build as build_blog_archives
 from refine_pages import refine
 from menu_pages import render as render_menu, PAGES as MENU_PAGES
@@ -84,6 +85,7 @@ def theme(text,path,blog=False):
    if u.startswith('images/'):
     el[attr]=('/blog/' if blog and (BLOG/u).exists() else '/')+u
  s=refine(s,path,blog)
+ if blog:quicken_blog(s,BLOG)
  for href in [asset_url('utilities.css'),asset_url('site.css')]:
   link=s.new_tag('link',rel='stylesheet',href=href);link['data-lp-theme']='';s.head.append(link)
  script=s.new_tag('script',src=asset_url('site.js'));script['defer']='';s.body.append(script)
