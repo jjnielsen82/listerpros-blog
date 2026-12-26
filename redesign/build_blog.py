@@ -15,6 +15,7 @@ shutil.copytree(R/'assets',OUT/'assets/lp'/VERSION,dirs_exist_ok=True)
 for name in ['robots.txt','sitemap.xml']:
  if (ROOT/name).exists():shutil.copy2(ROOT/name,OUT/name)
 shutil.copy2(R/'templates/blog-netlify.toml',OUT/'netlify.toml')
-(OUT/'_headers').unlink(missing_ok=True)
+# The header rules in netlify.toml never reach the live blog; this file does. Photos keep their name for good, so browsers may hold on to them.
+(OUT/'_headers').write_text('/images/*\n  Cache-Control: public, max-age=2592000\n')
 for p in OUT.rglob('*.html'):p.write_text(late_counters(p.read_text()))
 print('Built',len(list(OUT.rglob('*.html'))),'styled blog pages')
